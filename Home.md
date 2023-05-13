@@ -33,6 +33,9 @@
 📖 - O desenvolvimento da API é o estado na qual estamos mais focados agora, desenvolvendo as classes mostradas antes no diagrama, fazendo suas respectivas validações e melhorias. Além disso, estamos trabalhando na melhoria do Front-End do projeto.
 
 
+**No momento** você pode visualizar o código fonte do projeto em Java acessando a branch main.
+
+
 
 
 
