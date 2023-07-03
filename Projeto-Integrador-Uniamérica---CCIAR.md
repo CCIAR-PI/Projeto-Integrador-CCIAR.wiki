@@ -35,7 +35,7 @@
 
 📖 - O projeto já possui as possibilidades de cadastro de pessoas e atividades, porém ainda não foram finalizados o perfil e o login do administrador.
 
-- O Front-End ainda precisa de melhorias
+O Front-End ainda precisa de melhorias
 
 Você pode visualizar o código fonte do projeto em Java acessando a branch main, juntamente com o Front-End desenvolvido em VueJS.
 
