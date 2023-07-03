@@ -10,7 +10,10 @@
 
 ### Diagrama de Classes 
 
-![WhatsApp Image 2023-05-12 at 21 24 55(1)](https://github.com/CCIAR-PI/Projeto-Integrador-CCIAR/assets/101855454/fe4fb3e5-a06f-48aa-9b56-af8a5854d03c)
+![image](https://github.com/CCIAR-PI/Projeto-Integrador-CCIAR/assets/101855454/219ba417-c8cc-45a4-9dad-ca1bb6e83413)
+
+
+<!--[WhatsApp Image 2023-05-12 at 21 24 55(1)](https://github.com/CCIAR-PI/Projeto-Integrador-CCIAR/assets/101855454/fe4fb3e5-a06f-48aa-9b56-af8a5854d03c)-->
 
 
 ### Diagrama de Caso de Uso
