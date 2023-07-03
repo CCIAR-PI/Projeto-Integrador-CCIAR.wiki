@@ -33,10 +33,11 @@
 
 ## Desenvolvimento da API e das telas.
 
-📖 - O desenvolvimento da API é o estado na qual estamos mais focados agora, desenvolvendo as classes mostradas antes no diagrama, fazendo suas respectivas validações e melhorias. Além disso, estamos trabalhando na melhoria do Front-End do projeto.
+📖 - O projeto já possui as possibilidades de cadastro de pessoas e atividades, porém ainda não foram finalizados o perfil e o login do administrador.
 
+- O Front-End ainda precisa de melhorias
 
-**No momento** você pode visualizar o código fonte do projeto em Java acessando a branch main.
+Você pode visualizar o código fonte do projeto em Java acessando a branch main, juntamente com o Front-End desenvolvido em VueJS.
 
 
 
