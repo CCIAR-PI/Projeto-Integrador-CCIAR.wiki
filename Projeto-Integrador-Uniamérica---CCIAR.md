@@ -10,7 +10,7 @@
 
 ### Diagrama de Classes 
 
-![image](https://github.com/CCIAR-PI/Projeto-Integrador-CCIAR/assets/101855454/ab5f13a7-d6e5-4759-ad3a-ec08a82819ae)
+![DiagramaDeClassesPI drawio](https://github.com/CCIAR-PI/Projeto-Integrador-CCIAR/assets/101855454/7fdddb9e-d692-49de-925d-f12f4f29c7df)
 
 
 
@@ -20,6 +20,12 @@
 ### Diagrama de Caso de Uso
 
 ![WhatsApp Image 2023-05-13 at 13 07 11](https://github.com/CCIAR-PI/Projeto-Integrador-CCIAR/assets/101855454/61657700-a661-420c-88c4-4180ad359cbe)
+
+
+### Diagrama Conceitual
+
+
+![diagrama-conceitual drawio](https://github.com/CCIAR-PI/Projeto-Integrador-CCIAR/assets/101855454/7ee524e9-9e8e-484e-b904-428ba1e07b01)
 
 
 ## Organização das atividades no Trello
