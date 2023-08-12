@@ -26,6 +26,9 @@
 ![diagrama-conceitual drawio](https://github.com/CCIAR-PI/Projeto-Integrador-CCIAR/assets/101855454/29738d37-7dd2-4064-a351-9962cdd4ac8f)
 
 
+
+### Diagrama Físico
+
 ## Organização das atividades no Trello
 
 📖 - Após a diagramação, separamos as atividades de cada membro da equipe utilizando a ferramenta __Trello__, sendo cada membro responsável por determinada tela do projeto e determinada classe em Java, no momento do desenvolvimento da API.
