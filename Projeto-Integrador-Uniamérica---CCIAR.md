@@ -23,8 +23,7 @@
 
 ### Diagrama Conceitual
 
-
-![diagrama-conceitual drawio](https://github.com/CCIAR-PI/Projeto-Integrador-CCIAR/assets/101855454/7ee524e9-9e8e-484e-b904-428ba1e07b01)
+![diagrama-conceitual drawio](https://github.com/CCIAR-PI/Projeto-Integrador-CCIAR/assets/101855454/29738d37-7dd2-4064-a351-9962cdd4ac8f)
 
 
 ## Organização das atividades no Trello
