@@ -10,8 +10,7 @@
 
 ### Diagrama de Classes 
 
-![DiagramaDeClassesPI drawio](https://github.com/CCIAR-PI/Projeto-Integrador-CCIAR/assets/101855454/7fdddb9e-d692-49de-925d-f12f4f29c7df)
-
+![DiagramaDeClassesPI drawio](https://github.com/CCIAR-PI/Projeto-Integrador-CCIAR/assets/101855454/ebfeef9d-9b62-4aa1-93f8-0118e193c756)
 
 
 <!--[WhatsApp Image 2023-05-12 at 21 24 55(1)](https://github.com/CCIAR-PI/Projeto-Integrador-CCIAR/assets/101855454/fe4fb3e5-a06f-48aa-9b56-af8a5854d03c)-->
